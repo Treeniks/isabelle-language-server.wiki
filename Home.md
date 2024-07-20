@@ -10,7 +10,7 @@ The plan is to eventually merge these changes into upstream Isabelle, but I cann
 git clone https://gitlab.lrz.de/ls21/isabelle-language-server.git
 cd isabelle-language-server
 # (optional but recommended) to keep this fork separate from other Isabelle instances on your system
-echo "isabelle-language-server" >> etc/ISABELLE_IDENTIFIER
+echo "isabelle-language-server" >> ./etc/ISABELLE_IDENTIFIER
 ./Admin/init
 ```
 Lastly, you will need to add the `isabelle-language-server/bin` directory to your PATH, or fully qualify the path every time.
