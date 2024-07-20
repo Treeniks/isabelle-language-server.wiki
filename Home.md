@@ -42,4 +42,4 @@ mv ~/.isabelle/contrib/vscode_extension-* ~/.isabelle/contrib/vscode_extension-2
 
 ## Neovim
 
-Accompanying the changes from this repository, there is also a Neovim plugin implementing a language client. For the setup, refer to <https://github.com/Treeniks/isabelle-lsp.nvim/tree/isabelle-git>.
+Accompanying the changes from this repository, there is also a Neovim plugin implementing a language client. For the setup, refer to <https://github.com/Treeniks/isabelle-lsp.nvim/tree/isabelle-language-server>.
