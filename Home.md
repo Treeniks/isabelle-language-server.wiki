@@ -26,9 +26,9 @@ The VSCode extension is an Isabelle component which typically just gets download
 
 To build the extension, use the `isabelle component_vscode_extension` subcommand. Thus, to set up this fork's VSCode:
 
-1. run `isabelle component_vscode_extension -D ~/.isabelle/contrib/`
+1. run `isabelle component_vscode_extension -D ~/.isabelle/contrib/`\
     This command should create a `vscode_extension-**DATE**` where `**DATE**` is the current date.
-2. edit `Admin/components/main`
+2. edit `Admin/components/main`\
     Line 41: change `vscode_extension-20230206` to whatever directory name was created with the last command.
 
 Alternatively you may also use this automatic script, **but note that it might destroy Isabelle/VSCode for other instances of Isabelle**:
