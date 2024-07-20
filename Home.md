@@ -22,7 +22,7 @@ Also note that the first time you open a HOL theory, it will first have to build
 
 ## VSCode
 
-The VSCode extension is an Isabelle component which typically just gets downloaded from the Isabelle servers. Since my version of the extension is not on the servers yet, you will have to manually build it and insert the component. These components live within `~/.isabelle/contrib`, and the information on the components' version lives in `isabelle-language-server/Admin/components/main`.
+The VSCode extension is an Isabelle component which typically just gets downloaded from the Isabelle servers. Since my version of the extension is not on the servers yet, you will have to manually build it and insert the component. Isabelle components live within `~/.isabelle/contrib`, and the information on the components' version lives in `isabelle-language-server/Admin/components/main`.
 
 To build the extension, use the `isabelle component_vscode_extension` subcommand. Thus, to set up this fork's VSCode:
 
