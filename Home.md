@@ -1,3 +1,5 @@
+As of 2024-10-02 the changes in this repo have been upstreamed (https://isabelle.sketis.net/repos/isabelle/rev/9c2628a73a3a, https://isabelle.sketis.net/repos/isabelle/rev/aa77be3e8329), marking this repo and the steps described here unnecessary.
+
 # Isabelle Language Server
 
 I have spent the last 3 months or so trying to improve the Isabelle/VSCode experience for my bachelor's thesis. In the process, many changes were made to both the underlying language server, as well as the accompanying VSCode extension.
